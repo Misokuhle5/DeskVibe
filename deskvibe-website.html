@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DeskVibe - Modern • Local • Organized</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        
+        .hero .tagline {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+        
+        /* Products Section */
+        .products {
+            padding: 60px 0;
+            background: #f8f9fa;
+        }
+        
+        .products h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+            color: #333;
+        }
+        
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        
+        .product-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .product-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        
+        .product-card .price {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .product-card .description {
+            color: #666;
+            font-size: 1rem;
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            background: white;
+            padding: 50px 0;
+            text-align: center;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .cta-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+            min-width: 200px;
+        }
+        
+        .cta-primary {
+            background: #667eea;
+            color: white;
+        }
+        
+        .cta-primary:hover {
+            background: #5a6fd8;
+            transform: translateY(-2px);
+        }
+        
+        .cta-secondary {
+            background: #25D366;
+            color: white;
+        }
+        
+        .cta-secondary:hover {
+            background: #20c157;
+            transform: translateY(-2px);
+        }
+        
+        /* Footer */
+        .footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+            font-size: 0.9rem;
+        }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero .tagline {
+                font-size: 1rem;
+            }
+            
+            .products h2 {
+                font-size: 2rem;
+            }
+            
+            .product-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .cta-btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>DeskVibe – Modern • Local • Organized</h1>
+            <p class="tagline">Premium Desk Organizers </p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products">
+        <div class="container">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="images/065c1bbf775a0b35c36682d90ff7c927.jpg" alt="Ribbed Desk Caddy">
+                    <h3>Ribbed Desk Caddy</h3>
+                    <div class="price">R179.99</div>
+                    <p class="description">Multi-compartment for pens, scissors, notes</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/4a0ac0103e3e78c06ea6b362c50d9c18.jpg" alt="Tissue Box Cover">
+                    <h3>Tissue Box Cover</h3>
+                    <div class="price">R149.99</div>
+                    <p class="description">Sleek lid, fits standard boxes</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/5ab2c7d3b0401d0676f47389f9d9b27d.jpg" alt="Stackable Clip Tray">
+                    <h3>Stackable Clip Tray</h3>
+                    <div class="price">R199.99</div>
+                    <p class="description">Modular for clips & small items</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/63e2fb58e285acb72f771f60a03491f1.jpg" alt="Desktop Organizer Set">
+                    <h3>Desktop Organizer Set</h3>
+                    <div class="price">R229.99</div>
+                    <p class="description">Complete desk organization solution</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/6d1ddd47464717327e7a5fd786280869.jpg" alt="Premium Desk Tray">
+                    <h3>Premium Desk Tray</h3>
+                    <div class="price">R149.99</div>
+                    <p class="description">Elegant storage for documents & supplies</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/3bf798be4f1877b292c8db0dd6439a5d.jpg" alt="Compact Organizer">
+                    <h3>Compact Organizer</h3>
+                    <div class="price">R129.99</div>
+                    <p class="description">Space-saving desk essentials holder</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/580e527ae72b4e8a82f59057772c078a.jpg" alt="Multi-Level Caddy">
+                    <h3>Multi-Level Caddy</h3>
+                    <div class="price">R159.99</div>
+                    <p class="description">Tiered storage for maximum efficiency</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/8fe968ec78d24d16c740604bc956b025.jpg" alt="Executive Organizer">
+                    <h3>Executive Organizer</h3>
+                    <div class="price">R199.99</div>
+                    <p class="description">Premium workspace organization</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/a72efd109e6359e070fa3d8505ca1025.jpg" alt="Modular Desk Set">
+                    <h3>Modular Desk Set</h3>
+                    <div class="price">R99.99</div>
+                    <p class="description">Customizable desk organization system</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/bc167ea3e382766d3a1fcb132886de9f.jpg" alt="Sleek Storage Unit">
+                    <h3>Sleek Storage Unit</h3>
+                    <div class="price">R299.99</div>
+                    <p class="description">Modern minimalist desk storage</p>
+                </div>
+                
+                <div class="product-card">
+                    <img src="images/c3529f3f8807bde06dbc687bb5a436a8.jpg" alt="Professional Caddy">
+                    <h3>Professional Caddy</h3>
+                    <div class="price">R149.99</div>
+                    <p class="description">Business-grade desk organization</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-buttons">
+                <a href="mailto:misom1300@gmail.com?subject=Wholesale Inquiry" class="cta-btn cta-primary">Get Wholesale Pricing</a>
+                <a href="https://wa.me/27843894539?text=Hi, interested in DeskVibe products!" class="cta-btn cta-secondary">Chat on WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 DeskVibe •  Misokuhle Mdlankomo • misom1300@gmail.com • 084 389 4539</p>
+        </div>
+    </footer>
+</body>
+</html>
